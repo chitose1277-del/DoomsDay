@@ -1,0 +1,714 @@
+[
+  {
+    "id": "steve",
+    "name": "スティーブ・ロジャース",
+    "englishName": "STEVE ROGERS",
+    "alias": "キャプテン・アメリカ",
+    "aliasEn": "CAPTAIN AMERICA",
+    "actor": "Chris Evans",
+    "faction": "MCU",
+    "image": "",
+    "description": "第二次大戦期に超人血清で生まれた初代キャプテン・アメリカ。アベンジャーズの精神的支柱だった。",
+    "ability": "超人血清による身体能力、卓越した戦術眼、ヴィブラニウムの盾",
+    "history": [
+      "1940年代、超人兵士計画で強化。ヒドラとの戦いの末に氷漬けとなり、約70年後に目覚める",
+      "ニューヨーク決戦でアベンジャーズの指揮を執る",
+      "S.H.I.E.L.D.内部に潜むヒドラを暴き、組織は崩壊",
+      "ソコヴィア協定をめぐりトニー・スタークと対立し、アベンジャーズが分裂",
+      "エンドゲームでサノスを撃破後、インフィニティ・ストーンを返しに過去へ向かい、そのままペギーと人生を送る"
+    ],
+    "lastStatus": "老いた姿で現代に戻り、サム・ウィルソンに盾を託した。Doomsdayでの立ち位置は未公開",
+    "works": [
+      "Captain America: The First Avenger",
+      "The Avengers",
+      "Captain America: The Winter Soldier",
+      "Avengers: Age of Ultron",
+      "Captain America: Civil War",
+      "Avengers: Infinity War",
+      "Avengers: Endgame"
+    ],
+    "memo": "「盾を渡して引退した人」として覚えるとOK。今の“キャプテン・アメリカ”はサムなので混同注意。",
+    "doomsday": { "status": "CONFIRMED", "note": "最初のティーザー映像で出演が判明" }
+  },
+  {
+    "id": "thor",
+    "name": "ソー",
+    "englishName": "THOR ODINSON",
+    "alias": "雷神",
+    "aliasEn": "GOD OF THUNDER",
+    "actor": "Chris Hemsworth",
+    "faction": "MCU",
+    "image": "",
+    "description": "アスガルドの雷神。初期アベンジャーズの一人で、数々の喪失を経てきた。",
+    "ability": "雷の操作、怪力、飛行、長寿。武器はストームブレイカー（およびムジョルニア）",
+    "history": [
+      "故郷アスガルドがラグナロクで崩壊し、民と共に地球を目指す",
+      "インフィニティ・ウォーでストームブレイカーを入手するも、サノスの指パッチンを止められなかった",
+      "エンドゲーム後、新アスガルドをヴァルキリーに託しガーディアンズと宇宙へ",
+      "ゴアとの戦いでジェーン・フォスターを失い、ゴアの娘ラブを養女に迎える"
+    ],
+    "lastStatus": "養女ラブと共に、困っている人々を助ける旅を続けている",
+    "works": [
+      "Thor",
+      "The Avengers",
+      "Thor: The Dark World",
+      "Avengers: Age of Ultron",
+      "Thor: Ragnarok",
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "Thor: Love and Thunder"
+    ],
+    "memo": "現在は“父親”モード。ラブの存在を覚えておくと会話が追いやすい。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表（チェア発表）で確定" }
+  },
+  {
+    "id": "sam",
+    "name": "サム・ウィルソン",
+    "englishName": "SAM WILSON",
+    "alias": "キャプテン・アメリカ（元ファルコン）",
+    "aliasEn": "CAPTAIN AMERICA / FALCON",
+    "actor": "Anthony Mackie",
+    "faction": "MCU",
+    "image": "",
+    "description": "スティーブから盾を継いだ2代目キャプテン・アメリカ。超人血清は打っていない。",
+    "ability": "ワカンダ製ウィングスーツによる飛行、ヴィブラニウムの盾、空中戦闘",
+    "history": [
+      "元空軍のパラレスキュー隊員。ファルコンとしてスティーブと共闘",
+      "エンドゲームでスティーブから盾を託される",
+      "葛藤の末、2代目キャプテン・アメリカを正式に襲名",
+      "ロス大統領をめぐる事件（レッドハルク）を解決し、アベンジャーズ再建に動き出す"
+    ],
+    "lastStatus": "アベンジャーズ再結成に向けて動き出している",
+    "works": [
+      "Captain America: The Winter Soldier",
+      "Captain America: Civil War",
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "The Falcon and the Winter Soldier",
+      "Captain America: Brave New World"
+    ],
+    "memo": "「血清なしのキャップ」。“ニュー・アベンジャーズ”とは別にアベンジャーズ再建を進めている点がポイント。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "bucky",
+    "name": "バッキー・バーンズ",
+    "englishName": "BUCKY BARNES",
+    "alias": "ウィンター・ソルジャー（ホワイト・ウルフ）",
+    "aliasEn": "WINTER SOLDIER / WHITE WOLF",
+    "actor": "Sebastian Stan",
+    "faction": ["MCU", "NEW AVENGERS"],
+    "image": "",
+    "description": "かつて洗脳された暗殺者。現在はニュー・アベンジャーズの一員。",
+    "ability": "超人的な身体能力、ヴィブラニウム製の義手",
+    "history": [
+      "スティーブの親友。戦時中に転落し、ヒドラに洗脳され暗殺者ウィンター・ソルジャーとなる",
+      "ワカンダで洗脳を解かれ、“ホワイト・ウルフ”と呼ばれる",
+      "サムと共に戦い、過去の罪と向き合う",
+      "下院議員となった後、サンダーボルツに合流"
+    ],
+    "lastStatus": "ニュー・アベンジャーズの一員",
+    "works": [
+      "Captain America: The First Avenger",
+      "Captain America: The Winter Soldier",
+      "Captain America: Civil War",
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "The Falcon and the Winter Soldier",
+      "Thunderbolts*"
+    ],
+    "memo": "MCU初期組とニュー・アベンジャーズの“橋渡し役”。どちらの陣営フィルターでも表示される。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "scott",
+    "name": "スコット・ラング",
+    "englishName": "SCOTT LANG",
+    "alias": "アントマン",
+    "aliasEn": "ANT-MAN",
+    "actor": "Paul Rudd",
+    "faction": "MCU",
+    "image": "",
+    "description": "体の大きさを自在に変えるヒーロー。量子世界とのつながりが深い。",
+    "ability": "ピム粒子による縮小・巨大化、アリとの意思疎通",
+    "history": [
+      "元泥棒。ハンク・ピムからアントマンのスーツを受け継ぐ",
+      "シビル・ウォーでスティーブ側につき、巨大化（ジャイアントマン）を披露",
+      "量子世界に5年間閉じ込められ、帰還後にタイム・ヘイストを発案",
+      "量子世界で“征服者カーン”と対決し、家族と共に帰還"
+    ],
+    "lastStatus": "量子世界から帰還し日常に戻ったが、カーンの言葉に不安を残している",
+    "works": [
+      "Ant-Man",
+      "Captain America: Civil War",
+      "Ant-Man and the Wasp",
+      "Avengers: Endgame",
+      "Ant-Man and the Wasp: Quantumania"
+    ],
+    "memo": "娘キャシーとセットで覚える。エンドゲームの“タイム・ヘイスト”言い出しっぺ。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "shangchi",
+    "name": "シャン・チー",
+    "englishName": "SHANG-CHI",
+    "alias": "ショーン",
+    "aliasEn": "SHAUN",
+    "actor": "Simu Liu",
+    "faction": "MCU",
+    "image": "",
+    "description": "父から“テン・リングス”を受け継いだ武術の達人。",
+    "ability": "高度な武術、テン・リングスの操作",
+    "history": [
+      "テン・リングス組織の首領ウェンウーの息子として育つ",
+      "父と対決し、テン・リングスを継承",
+      "ウォン、ブルース・バナー、キャロル・ダンヴァースと対面。リングが謎のビーコンを発していることが判明"
+    ],
+    "lastStatus": "テン・リングスの発するビーコンの謎が残されたまま",
+    "works": ["Shang-Chi and the Legend of the Ten Rings"],
+    "memo": "単独作1本のみなので予習コスパが良い。“リングの謎”は未回収の伏線。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "yelena",
+    "name": "エレーナ・ベロワ",
+    "englishName": "YELENA BELOVA",
+    "alias": "ブラック・ウィドウ",
+    "aliasEn": "BLACK WIDOW",
+    "actor": "Florence Pugh",
+    "faction": "NEW AVENGERS",
+    "image": "",
+    "description": "ナターシャ・ロマノフの“妹”。ニュー・アベンジャーズの中心人物。",
+    "ability": "レッドルームで鍛えられた戦闘・諜報技術",
+    "history": [
+      "レッドルームで育成されたウィドウの一人。姉ナターシャと再会し共闘",
+      "ナターシャの死の真相を追う",
+      "ヴァレンティーナの下で任務をこなす中、サンダーボルツの面々と出会う",
+      "ボブ（セントリー）の暴走を、仲間と共に“寄り添う”ことで止める"
+    ],
+    "lastStatus": "ニュー・アベンジャーズの中心人物",
+    "works": ["Black Widow", "Hawkeye", "Thunderbolts*"],
+    "memo": "サンダーボルツ組のまとめ役。ナターシャとの関係は『Black Widow』で。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "walker",
+    "name": "ジョン・ウォーカー",
+    "englishName": "JOHN WALKER",
+    "alias": "U.S.エージェント",
+    "aliasEn": "U.S. AGENT",
+    "actor": "Wyatt Russell",
+    "faction": "NEW AVENGERS",
+    "image": "",
+    "description": "政府に任命された“代理キャプテン・アメリカ”だった男。",
+    "ability": "超人血清による身体能力、軍事訓練",
+    "history": [
+      "政府によりキャプテン・アメリカに任命される",
+      "超人血清を打ち、民衆の前で暴走したことで称号を剥奪",
+      "ヴァレンティーナの下でU.S.エージェントとして活動",
+      "サンダーボルツに合流"
+    ],
+    "lastStatus": "ニュー・アベンジャーズの一員",
+    "works": ["The Falcon and the Winter Soldier", "Thunderbolts*"],
+    "memo": "“もう一人のキャプテン・アメリカ”。サムとの因縁を押さえておく。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "alexei",
+    "name": "アレクセイ・ショスタコフ",
+    "englishName": "ALEXEI SHOSTAKOV",
+    "alias": "レッド・ガーディアン",
+    "aliasEn": "RED GUARDIAN",
+    "actor": "David Harbour",
+    "faction": "NEW AVENGERS",
+    "image": "",
+    "description": "ソ連が生んだ超人兵士。エレーナの“父親”役。",
+    "ability": "超人的な怪力と耐久力",
+    "history": [
+      "ソ連版キャプテン・アメリカとして作られた超人兵士",
+      "潜入任務中、ナターシャとエレーナの“父”として暮らした過去を持つ",
+      "サンダーボルツの一員として戦う"
+    ],
+    "lastStatus": "ニュー・アベンジャーズの一員",
+    "works": ["Black Widow", "Thunderbolts*"],
+    "memo": "チームのムードメーカー。エレーナとの親子関係がドラマの軸。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "ava",
+    "name": "エイヴァ・スター",
+    "englishName": "AVA STARR",
+    "alias": "ゴースト",
+    "aliasEn": "GHOST",
+    "actor": "Hannah John-Kamen",
+    "faction": "NEW AVENGERS",
+    "image": "",
+    "description": "量子実験事故で“物体をすり抜ける”体質になった元工作員。",
+    "ability": "物質透過（フェイズシフト）",
+    "history": [
+      "父の量子実験の事故で体が不安定化し、苦痛に苦しむ",
+      "治療のためハンク・ピムらと対立したのち、救われる",
+      "ヴァレンティーナの下で働いた後、サンダーボルツに合流"
+    ],
+    "lastStatus": "ニュー・アベンジャーズの一員",
+    "works": ["Ant-Man and the Wasp", "Thunderbolts*"],
+    "memo": "『アントマン＆ワスプ』の敵役だった人。量子世界つながり。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "bob",
+    "name": "ボブ・レイノルズ",
+    "englishName": "BOB REYNOLDS",
+    "alias": "セントリー／ヴォイド",
+    "aliasEn": "SENTRY / THE VOID",
+    "actor": "Lewis Pullman",
+    "faction": "NEW AVENGERS",
+    "image": "",
+    "description": "強大な力と、闇の人格“ヴォイド”を抱える青年。",
+    "ability": "飛行、怪力、エネルギー放出などの強大な力。闇の人格ヴォイドは人を影に呑み込む",
+    "history": [
+      "ヴァレンティーナが進めた“セントリー計画”の被験者",
+      "闇の人格ヴォイドが暴走し、ニューヨークを影で覆う",
+      "エレーナたちに救われ、サンダーボルツの仲間になる"
+    ],
+    "lastStatus": "ニュー・アベンジャーズの一員",
+    "works": ["Thunderbolts*"],
+    "memo": "チーム最強クラスだが最も不安定。“ボブ”の内面がカギ。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "joaquin",
+    "name": "ホアキン・トレス",
+    "englishName": "JOAQUIN TORRES",
+    "alias": "ファルコン",
+    "aliasEn": "FALCON",
+    "actor": "Danny Ramirez",
+    "faction": "NEW AVENGERS",
+    "image": "",
+    "description": "サムの後を継いだ2代目ファルコン。",
+    "ability": "ウィングスーツによる飛行・空中戦闘",
+    "history": [
+      "空軍中尉としてサムの任務をサポート",
+      "サムがキャプテン・アメリカとなった後、2代目ファルコンに",
+      "サムの相棒としてロス大統領をめぐる事件に関わる"
+    ],
+    "lastStatus": "サムの相棒として2代目ファルコンを務める",
+    "works": ["The Falcon and the Winter Soldier", "Captain America: Brave New World"],
+    "memo": "本サイトの分類上はこの陣営だが、劇中ではサム側の人物。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "cassie",
+    "name": "キャシー・ラング",
+    "englishName": "CASSIE LANG",
+    "alias": "",
+    "aliasEn": "",
+    "actor": "Kathryn Newton",
+    "faction": "NEW AVENGERS",
+    "image": "",
+    "description": "スコット・ラングの娘。自作のスーツで量子世界の冒険に挑んだ。",
+    "ability": "ピム粒子スーツによる縮小・巨大化、科学知識",
+    "history": [
+      "父スコットの不在中に成長",
+      "量子世界へ信号を送る装置を作り、家族ごと量子世界に引き込まれる",
+      "自らスーツを着て、征服者カーンとの戦いに参加"
+    ],
+    "lastStatus": "量子世界から家族と共に帰還",
+    "works": ["Ant-Man", "Ant-Man and the Wasp", "Avengers: Endgame", "Ant-Man and the Wasp: Quantumania"],
+    "memo": "本サイトの分類上はこの陣営。劇中での所属はDoomsday本編で確認。",
+    "doomsday": { "status": "CONFIRMED", "note": "チェア発表には含まれず、CinemaCon 2026の予告映像と本人発表で判明" }
+  },
+  {
+    "id": "shuri",
+    "name": "シュリ",
+    "englishName": "SHURI",
+    "alias": "ブラックパンサー",
+    "aliasEn": "BLACK PANTHER",
+    "actor": "Letitia Wright",
+    "faction": "WAKANDA",
+    "image": "",
+    "description": "ワカンダの天才科学者。兄ティ・チャラの死後、新たなブラックパンサーとなった。",
+    "ability": "高度な科学技術、ハート型ハーブによるブラックパンサーの力",
+    "history": [
+      "兄ティ・チャラを支える技術者としてワカンダの技術を発展させる",
+      "兄の死と、母ラモンダの死を経験",
+      "ハート型ハーブを再生させ、自らブラックパンサーとなる",
+      "タロカンの王ネイモアと戦い、最終的に休戦を選ぶ"
+    ],
+    "lastStatus": "新たなブラックパンサー",
+    "works": ["Black Panther", "Avengers: Infinity War", "Avengers: Endgame", "Black Panther: Wakanda Forever"],
+    "memo": "ネイモアとの“休戦”関係を覚えておくと、ワカンダ×タロカンの距離感がわかる。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "mbaku",
+    "name": "エムバク",
+    "englishName": "M'BAKU",
+    "alias": "",
+    "aliasEn": "",
+    "actor": "Winston Duke",
+    "faction": "WAKANDA",
+    "image": "",
+    "description": "山岳部族ジャバリ族の長。かつての対立者から、ワカンダの重要な支え手へ。",
+    "ability": "怪力と格闘技術、部族を率いる統率力",
+    "history": [
+      "ティ・チャラの王位に挑戦するが敗北",
+      "その後ティ・チャラに協力し、サノス軍との戦いに参戦",
+      "ネイモアとの戦争でシュリを支える"
+    ],
+    "lastStatus": "ジャバリ族の長としてワカンダを支えている",
+    "works": ["Black Panther", "Avengers: Infinity War", "Avengers: Endgame", "Black Panther: Wakanda Forever"],
+    "memo": "“豪快な味方”枠。ワカンダの政治の動きにも注目。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "namor",
+    "name": "ネイモア",
+    "englishName": "NAMOR",
+    "alias": "ククルカン",
+    "aliasEn": "K'UK'ULKAN",
+    "actor": "Tenoch Huerta Mejía",
+    "faction": "TALOKAN",
+    "image": "",
+    "description": "海底王国タロカンの王。地上世界に強い警戒心を持つ。",
+    "ability": "怪力、水中呼吸、足首の翼による飛行、長寿",
+    "history": [
+      "数百年にわたりタロカンを率いてきた王",
+      "ヴィブラニウムを狙う地上世界の動きをきっかけに、ワカンダと戦争になる",
+      "シュリとの戦いの末、休戦を受け入れる"
+    ],
+    "lastStatus": "ワカンダと休戦。地上世界への警戒は崩していない",
+    "works": ["Black Panther: Wakanda Forever"],
+    "memo": "味方とも敵とも言い切れない“アンチヒーロー”。立ち位置に注意。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "namora",
+    "name": "ナモラ",
+    "englishName": "NAMORA",
+    "alias": "",
+    "aliasEn": "",
+    "actor": "Mabel Cadena",
+    "faction": "TALOKAN",
+    "image": "",
+    "description": "タロカンの戦士。ネイモアに忠誠を誓う側近。",
+    "ability": "水中での高い戦闘能力",
+    "history": [
+      "ネイモアの側近としてワカンダとの戦争に参加"
+    ],
+    "lastStatus": "ネイモアの側近としてタロカンに仕えている",
+    "works": ["Black Panther: Wakanda Forever"],
+    "memo": "ネイモアとセットで覚える。",
+    "doomsday": { "status": "CONFIRMED", "note": "公式キャストとして掲載" }
+  },
+  {
+    "id": "loki",
+    "name": "ロキ",
+    "englishName": "LOKI",
+    "alias": "悪戯の神",
+    "aliasEn": "GOD OF MISCHIEF",
+    "actor": "Tom Hiddleston",
+    "faction": "TIME / MULTIVERSE",
+    "image": "",
+    "description": "ソーの義弟。現在登場しているのは2012年から逃げた“変異体”のロキ。",
+    "ability": "魔術、幻影、変身。時間の流れに干渉する能力を得た",
+    "history": [
+      "ニューヨーク決戦を引き起こした張本人",
+      "本来のロキはインフィニティ・ウォーでサノスに殺される",
+      "エンドゲームのタイム・ヘイスト中、2012年のロキがテッセラクトで逃走し、TVAに捕まる",
+      "TVAと協力し時間の崩壊を止めようとするが、最終的に自ら“時の終わり”に残る"
+    ],
+    "lastStatus": "時の終わりで、枝分かれしたタイムラインを一人で束ね続けている",
+    "works": [
+      "Thor",
+      "The Avengers",
+      "Thor: The Dark World",
+      "Thor: Ragnarok",
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "Loki"
+    ],
+    "memo": "“映画のロキ”と“ドラマのロキ”は別個体。マルチバースの守り手になっている。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "peggy",
+    "name": "ペギー・カーター",
+    "englishName": "PEGGY CARTER",
+    "alias": "エージェント・カーター／キャプテン・カーター",
+    "aliasEn": "AGENT CARTER / CAPTAIN CARTER",
+    "actor": "Hayley Atwell",
+    "faction": "TIME / MULTIVERSE",
+    "image": "",
+    "description": "スティーブ・ロジャースの想い人。世界線によって姿が大きく異なる。",
+    "ability": "諜報・格闘技術（別世界のキャプテン・カーターは超人血清を受けている）",
+    "history": [
+      "第二次大戦期、SSRのエージェントとしてスティーブと共に戦う",
+      "戦後、S.H.I.E.L.D.の創設に関わる",
+      "エンドゲームで過去に残ったスティーブと人生を共にしたことが示される",
+      "別の世界（Earth-838）では“キャプテン・カーター”としてイルミナティに所属し、戦死"
+    ],
+    "lastStatus": "Doomsdayに登場するのがどの世界のペギーかは未公開",
+    "works": [
+      "Captain America: The First Avenger",
+      "Agent Carter",
+      "Avengers: Endgame",
+      "Doctor Strange in the Multiverse of Madness",
+      "What If...?"
+    ],
+    "memo": "“どのペギーか”が最大のポイント。分類はマルチバース枠にしている。",
+    "doomsday": { "status": "REPORTED", "note": "出演は報道ベース（公式チェア発表には含まれない）。役柄は未公開" }
+  },
+  {
+    "id": "professorx",
+    "name": "プロフェッサーX",
+    "englishName": "PROFESSOR X",
+    "alias": "チャールズ・エグゼビア",
+    "aliasEn": "CHARLES XAVIER",
+    "actor": "Patrick Stewart",
+    "faction": "FOX X-MEN",
+    "image": "",
+    "description": "X-MENの創設者で、世界最強のテレパス。",
+    "ability": "強力なテレパシー（読心・精神操作）",
+    "history": [
+      "恵まれし子らの学園を設立し、ミュータントと人類の共存を目指す",
+      "Days of Future Pastで、未来を変えるために過去へ意識を送る作戦を指揮",
+      "Loganでは2029年の世界で死を迎える",
+      "別の世界（Earth-838）の彼はイルミナティの一員として登場し、戦死"
+    ],
+    "lastStatus": "Doomsdayに登場するのがどの世界のエグゼビアかは未公開",
+    "works": [
+      "X-Men",
+      "X2",
+      "X-Men: The Last Stand",
+      "X-Men: Days of Future Past",
+      "Logan",
+      "Doctor Strange in the Multiverse of Madness"
+    ],
+    "memo": "旧FOX版X-MENの“顔”。マグニートーとの友情と対立がセット。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "magneto",
+    "name": "マグニートー",
+    "englishName": "MAGNETO",
+    "alias": "エリック・レーンシャー",
+    "aliasEn": "ERIK LEHNSHERR",
+    "actor": "Ian McKellen",
+    "faction": "FOX X-MEN",
+    "image": "",
+    "description": "磁力を操るミュータント。エグゼビアの旧友にして宿敵。",
+    "ability": "磁力・金属の操作",
+    "history": [
+      "人類からミュータントを守るため、過激な手段も辞さない“ブラザーフッド”を率いる",
+      "エグゼビアとは理想を巡って対立と協力を繰り返す",
+      "Days of Future Pastの荒廃した未来では、エグゼビアと共に戦う"
+    ],
+    "lastStatus": "Days of Future Past以降の消息は描かれていない",
+    "works": ["X-Men", "X2", "X-Men: The Last Stand", "X-Men: Days of Future Past"],
+    "memo": "敵か味方かは状況次第。エグゼビアと並べて覚える。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "cyclops",
+    "name": "サイクロップス",
+    "englishName": "CYCLOPS",
+    "alias": "スコット・サマーズ",
+    "aliasEn": "SCOTT SUMMERS",
+    "actor": "James Marsden",
+    "faction": "FOX X-MEN",
+    "image": "",
+    "description": "X-MENの現場リーダー。目から破壊光線を放つ。",
+    "ability": "オプティック・ブラスト（バイザー／サングラスで制御）",
+    "history": [
+      "X-MENの現場リーダーとして活動",
+      "The Last Standで、ジーン・グレイ（フェニックス）に命を奪われる",
+      "Days of Future Pastで改変された未来では、生存した姿が描かれる"
+    ],
+    "lastStatus": "改変された未来（Days of Future Past）で生存が描かれた",
+    "works": ["X-Men", "X2", "X-Men: The Last Stand", "X-Men: Days of Future Past"],
+    "memo": "“死んだはず→改変後の未来で生きていた”を押さえておく。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "beast",
+    "name": "ビースト",
+    "englishName": "BEAST",
+    "alias": "ハンク・マッコイ",
+    "aliasEn": "HANK McCOY",
+    "actor": "Kelsey Grammer",
+    "faction": "FOX X-MEN",
+    "image": "",
+    "description": "青い毛に覆われた天才科学者のミュータント。",
+    "ability": "高い知能、怪力と俊敏性",
+    "history": [
+      "The Last Standでは政府のミュータント担当長官を務める",
+      "The Marvelsのポストクレジットで、別の世界に飛ばされたモニカ・ランボーの前に現れる"
+    ],
+    "lastStatus": "The Marvelsのポストクレジットで、MCU側との接点が示された",
+    "works": ["X-Men: The Last Stand", "X-Men: Days of Future Past", "The Marvels"],
+    "memo": "MCUとFOX版X-MENを最初につないだ人物の一人。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "nightcrawler",
+    "name": "ナイトクローラー",
+    "englishName": "NIGHTCRAWLER",
+    "alias": "カート・ワグナー",
+    "aliasEn": "KURT WAGNER",
+    "actor": "Alan Cumming",
+    "faction": "FOX X-MEN",
+    "image": "",
+    "description": "瞬間移動を使う、信心深いミュータント。",
+    "ability": "テレポーテーション、高い身体能力",
+    "history": [
+      "X2でホワイトハウス襲撃事件に利用されるが、のちにX-MENと協力"
+    ],
+    "lastStatus": "X2以降の消息は描かれていない",
+    "works": ["X2"],
+    "memo": "出演はX2のみ。約20年ぶりの復帰になる。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "mystique",
+    "name": "ミスティーク",
+    "englishName": "MYSTIQUE",
+    "alias": "レイヴン・ダークホルム",
+    "aliasEn": "RAVEN DARKHÖLME",
+    "actor": "Rebecca Romijn",
+    "faction": "FOX X-MEN",
+    "image": "",
+    "description": "あらゆる人物に化けられる変身能力者。マグニートーの右腕だった。",
+    "ability": "変身能力、高い格闘技術",
+    "history": [
+      "マグニートーの側近として暗躍",
+      "The Last Standでミュータント能力を失い、マグニートーに見捨てられる"
+    ],
+    "lastStatus": "The Last Standでミュータント能力を失った状態が最後",
+    "works": ["X-Men", "X2", "X-Men: The Last Stand"],
+    "memo": "“能力を失ったまま”で止まっているのがポイント。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "gambit",
+    "name": "ガンビット",
+    "englishName": "GAMBIT",
+    "alias": "レミー・ルボー",
+    "aliasEn": "REMY LeBEAU",
+    "actor": "Channing Tatum",
+    "faction": "FOX X-MEN",
+    "image": "",
+    "description": "トランプに運動エネルギーを込めて爆発させるミュータント。",
+    "ability": "物体に運動エネルギーをチャージして爆発させる",
+    "history": [
+      "TVAが不要なものを捨てる“虚無（ヴォイド）”で生き延びていた",
+      "デッドプールとウルヴァリンに協力し、カサンドラ・ノヴァの軍勢と戦う"
+    ],
+    "lastStatus": "虚無での戦い以降の消息は描かれていない",
+    "works": ["Deadpool & Wolverine"],
+    "memo": "“実現しなかったFOX版ガンビット”ネタを背負ったキャラ。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "reed",
+    "name": "リード・リチャーズ",
+    "englishName": "REED RICHARDS",
+    "alias": "ミスター・ファンタスティック",
+    "aliasEn": "MISTER FANTASTIC",
+    "actor": "Pedro Pascal",
+    "faction": "EARTH-828",
+    "image": "",
+    "description": "ファンタスティック・フォーのリーダーで天才科学者。別の地球（Earth-828）の住人。",
+    "ability": "体を自在に伸縮させる能力、天才的な頭脳",
+    "history": [
+      "宇宙飛行中に宇宙線を浴び、仲間と共に能力を得る",
+      "地球を喰らおうとするギャラクタスと対決",
+      "息子フランクリンが誕生"
+    ],
+    "lastStatus": "ギャラクタスを退け、家族と共に暮らしている",
+    "works": ["The Fantastic Four: First Steps"],
+    "memo": "MCU本流（Earth-616）とは別の地球の人。“どうやって合流するか”が見どころ。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "sue",
+    "name": "スー・ストーム",
+    "englishName": "SUE STORM",
+    "alias": "インビジブル・ウーマン",
+    "aliasEn": "INVISIBLE WOMAN",
+    "actor": "Vanessa Kirby",
+    "faction": "EARTH-828",
+    "image": "",
+    "description": "透明化とフォースフィールドを操る、ファンタスティック・フォーの一員。",
+    "ability": "透明化、フォースフィールドの生成",
+    "history": [
+      "宇宙線を浴びて能力を得る",
+      "息子フランクリンを出産",
+      "ギャラクタスとの戦いで力を使い果たして倒れるが、フランクリンの力で蘇る"
+    ],
+    "lastStatus": "家族と暮らす中、フランクリンのそばにドクター・ドゥームと思われる人物が現れる場面が描かれた",
+    "works": ["The Fantastic Four: First Steps"],
+    "memo": "ミッドクレジットの“フランクリンとドゥーム”の場面は必修。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "johnny",
+    "name": "ジョニー・ストーム",
+    "englishName": "JOHNNY STORM",
+    "alias": "ヒューマン・トーチ",
+    "aliasEn": "HUMAN TORCH",
+    "actor": "Joseph Quinn",
+    "faction": "EARTH-828",
+    "image": "",
+    "description": "全身を炎に変えて飛ぶ、スーの弟。",
+    "ability": "発火・炎の操作、飛行",
+    "history": [
+      "宇宙線を浴びて能力を得る",
+      "シルバーサーファーと交流し、ギャラクタスに関する情報を解き明かす"
+    ],
+    "lastStatus": "ギャラクタスとの戦いを経て、チームと共にいる",
+    "works": ["The Fantastic Four: First Steps"],
+    "memo": "チームの若手。シルバーサーファーとの関係を押さえる。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "ben",
+    "name": "ベン・グリム",
+    "englishName": "BEN GRIMM",
+    "alias": "ザ・シング",
+    "aliasEn": "THE THING",
+    "actor": "Ebon Moss-Bachrach",
+    "faction": "EARTH-828",
+    "image": "",
+    "description": "岩のような体を持つ怪力の持ち主。リードの親友。",
+    "ability": "岩のような体による怪力と耐久力",
+    "history": [
+      "宇宙線を浴びて岩の体に変わる",
+      "ギャラクタスとの戦いでチームを支える"
+    ],
+    "lastStatus": "ギャラクタスとの戦いを経て、チームと共にいる",
+    "works": ["The Fantastic Four: First Steps"],
+    "memo": "見た目で一発でわかる人。リードの親友ポジション。",
+    "doomsday": { "status": "CONFIRMED", "note": "2025年3月の公式キャスト発表で確定" }
+  },
+  {
+    "id": "doom",
+    "name": "ドクター・ドゥーム",
+    "englishName": "DOCTOR DOOM",
+    "alias": "ヴィクター・フォン・ドゥーム",
+    "aliasEn": "VICTOR VON DOOM",
+    "actor": "Robert Downey Jr.",
+    "faction": "VILLAINS",
+    "image": "",
+    "description": "本作のタイトルを背負う最大の脅威。MCUでの素性や目的はほぼ未公開。",
+    "ability": "MCUでの能力は未公開（原作コミックでは科学と魔術の両方を操る）",
+    "history": [
+      "2024年のサンディエゴ・コミコンで、ロバート・ダウニー・Jr.が演じることが発表される",
+      "The Fantastic Four: First Stepsのミッドクレジットで、ドゥームと思われる人物がフランクリンのそばに現れる"
+    ],
+    "lastStatus": "未公開",
+    "works": ["The Fantastic Four: First Steps"],
+    "memo": "原作ではラトベリアの君主。演者がトニー・スタークと同じなのは要注目ポイント（理由は未公開）。",
+    "doomsday": { "status": "CONFIRMED", "note": "2024年サンディエゴ・コミコンで発表" }
+  }
+]

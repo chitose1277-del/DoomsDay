@@ -1,0 +1,218 @@
+[
+  {
+    "year": "2000",
+    "universe": "FOX",
+    "work": "X-Men",
+    "title": "X-MEN、映画の世界へ",
+    "description": "エグゼビア率いるX-MENと、マグニートー率いるブラザーフッドの対立が描かれる。FOX版X-MENシリーズの始まり。",
+    "characters": ["Professor X", "Magneto", "Cyclops", "Mystique"],
+    "importance": "mid"
+  },
+  {
+    "year": "2003",
+    "universe": "FOX",
+    "work": "X2",
+    "title": "ナイトクローラー登場",
+    "description": "ミュータント排斥を狙う陰謀に、X-MENとマグニートーが一時共闘。ナイトクローラーが初登場。",
+    "characters": ["Nightcrawler", "Professor X", "Magneto"],
+    "importance": "low"
+  },
+  {
+    "year": "2006",
+    "universe": "FOX",
+    "work": "X-Men: The Last Stand",
+    "title": "“キュア”とフェニックス",
+    "description": "ミュータント能力を消す“キュア”をめぐる戦い。サイクロップスが命を落とし、ミスティークは能力を失う。",
+    "characters": ["Cyclops", "Mystique", "Beast", "Magneto"],
+    "importance": "mid"
+  },
+  {
+    "year": "2011",
+    "universe": "EARTH-616",
+    "work": "Captain America: The First Avenger",
+    "title": "最初のアベンジャー誕生",
+    "description": "1940年代、スティーブ・ロジャースが超人兵士計画で強化。ヒドラとの戦いの末、氷の中で眠りにつく。",
+    "characters": ["Steve Rogers", "Peggy Carter", "Bucky Barnes"],
+    "importance": "high"
+  },
+  {
+    "year": "2012",
+    "universe": "EARTH-616",
+    "work": "The Avengers",
+    "title": "ニューヨーク決戦",
+    "description": "ロキ率いるチタウリ軍がニューヨークを侵攻。アベンジャーズが初めて結成される。",
+    "characters": ["Tony Stark", "Steve Rogers", "Thor", "Loki"],
+    "importance": "high"
+  },
+  {
+    "year": "2014",
+    "universe": "EARTH-616",
+    "work": "Captain America: The Winter Soldier",
+    "title": "S.H.I.E.L.D.崩壊",
+    "description": "S.H.I.E.L.D.内部にヒドラが潜んでいたことが判明し、組織は崩壊。洗脳されたバッキーが“ウィンター・ソルジャー”として現れる。",
+    "characters": ["Steve Rogers", "Bucky Barnes", "Sam Wilson"],
+    "importance": "high"
+  },
+  {
+    "year": "2014",
+    "universe": "FOX",
+    "work": "X-Men: Days of Future Past",
+    "title": "未来を書き換える作戦",
+    "description": "荒廃した未来を変えるため、過去へ意識を送る作戦が実行される。改変後の未来ではサイクロップスらの生存が描かれる。",
+    "characters": ["Professor X", "Magneto", "Cyclops", "Beast"],
+    "importance": "mid"
+  },
+  {
+    "year": "2016",
+    "universe": "EARTH-616",
+    "work": "Captain America: Civil War",
+    "title": "アベンジャーズ分裂",
+    "description": "ヒーローを国連の管理下に置くソコヴィア協定をめぐり、スティーブとトニーが対立。アベンジャーズは分裂する。",
+    "characters": ["Steve Rogers", "Tony Stark", "Bucky Barnes", "Scott Lang"],
+    "importance": "high"
+  },
+  {
+    "year": "2017",
+    "universe": "EARTH-616",
+    "work": "Thor: Ragnarok",
+    "title": "アスガルド崩壊",
+    "description": "死の女神ヘラとの戦いの末、アスガルドは滅亡。ソーは民を連れて地球を目指す。",
+    "characters": ["Thor", "Loki"],
+    "importance": "mid"
+  },
+  {
+    "year": "2018",
+    "universe": "EARTH-616",
+    "work": "Avengers: Infinity War",
+    "title": "指パッチン",
+    "description": "6つのインフィニティ・ストーンを揃えたサノスが指を鳴らし、全宇宙の生命の半分が消滅する。",
+    "characters": ["Thor", "Steve Rogers", "Shuri", "Bucky Barnes"],
+    "importance": "high"
+  },
+  {
+    "year": "2019",
+    "universe": "EARTH-616",
+    "work": "Avengers: Endgame",
+    "title": "タイム・ヘイストと継承",
+    "description": "過去からストーンを集めサノスを打倒。トニーは命を落とし、スティーブはサムに盾を託す。混乱の中、2012年のロキがテッセラクトで逃走する。",
+    "characters": ["Steve Rogers", "Thor", "Sam Wilson", "Scott Lang", "Loki"],
+    "importance": "high"
+  },
+  {
+    "year": "2021",
+    "universe": "EARTH-616",
+    "work": "The Falcon and the Winter Soldier",
+    "title": "2代目キャプテン・アメリカ",
+    "description": "政府が任命したジョン・ウォーカーが称号を剥奪され、サムが正式にキャプテン・アメリカを継ぐ。",
+    "characters": ["Sam Wilson", "Bucky Barnes", "John Walker", "Joaquin Torres"],
+    "importance": "mid"
+  },
+  {
+    "year": "2021",
+    "universe": "TVA",
+    "work": "Loki (Season 1)",
+    "title": "神聖時間軸の崩壊",
+    "description": "2012年から逃げたロキがTVAに捕まる。時の終わりで“在り続ける者”が倒され、時間軸が枝分かれを始める。",
+    "characters": ["Loki"],
+    "importance": "high"
+  },
+  {
+    "year": "2021",
+    "universe": "EARTH-616",
+    "work": "Shang-Chi and the Legend of the Ten Rings",
+    "title": "テン・リングスの継承",
+    "description": "シャン・チーが父ウェンウーと対決し、テン・リングスを受け継ぐ。リングが謎のビーコンを発していることが判明。",
+    "characters": ["Shang-Chi"],
+    "importance": "mid"
+  },
+  {
+    "year": "2022",
+    "universe": "EARTH-838",
+    "work": "Doctor Strange in the Multiverse of Madness",
+    "title": "別世界のイルミナティ",
+    "description": "別の世界（Earth-838）で、プロフェッサーXやキャプテン・カーターらが属する“イルミナティ”が登場する。",
+    "characters": ["Professor X", "Peggy Carter"],
+    "importance": "mid"
+  },
+  {
+    "year": "2022",
+    "universe": "EARTH-616",
+    "work": "Black Panther: Wakanda Forever",
+    "title": "ワカンダ vs タロカン",
+    "description": "ティ・チャラ亡き後のワカンダと、海底王国タロカンが衝突。シュリが新たなブラックパンサーとなり、ネイモアと休戦する。",
+    "characters": ["Shuri", "M'Baku", "Namor", "Namora"],
+    "importance": "high"
+  },
+  {
+    "year": "2023",
+    "universe": "EARTH-616",
+    "work": "Ant-Man and the Wasp: Quantumania",
+    "title": "征服者カーン",
+    "description": "ラング一家が量子世界に引き込まれ、追放されていた“征服者カーン”と対決する。",
+    "characters": ["Scott Lang", "Cassie Lang"],
+    "importance": "mid"
+  },
+  {
+    "year": "2023",
+    "universe": "TVA",
+    "work": "Loki (Season 2)",
+    "title": "ロキ、時の玉座へ",
+    "description": "時間の織機が崩壊の危機に。ロキは自ら時の終わりに留まり、枝分かれしたタイムラインを束ねる役目を引き受ける。",
+    "characters": ["Loki"],
+    "importance": "high"
+  },
+  {
+    "year": "2023",
+    "universe": "EARTH-616",
+    "work": "The Marvels",
+    "title": "ビースト、MCUに現る",
+    "description": "ポストクレジットで、別の世界に飛ばされたモニカ・ランボーの前にビーストが現れる。",
+    "characters": ["Beast"],
+    "importance": "low"
+  },
+  {
+    "year": "2024",
+    "universe": "TVA",
+    "work": "Deadpool & Wolverine",
+    "title": "虚無（ヴォイド）の戦い",
+    "description": "TVAが不要なものを捨てる“虚無”で、ガンビットたちがデッドプールとウルヴァリンに協力して戦う。",
+    "characters": ["Gambit"],
+    "importance": "mid"
+  },
+  {
+    "year": "2025",
+    "universe": "EARTH-616",
+    "work": "Captain America: Brave New World",
+    "title": "アベンジャーズ再建へ",
+    "description": "ロス大統領をめぐる事件を経て、サムがアベンジャーズの再建に乗り出す。",
+    "characters": ["Sam Wilson", "Joaquin Torres"],
+    "importance": "high"
+  },
+  {
+    "year": "2025",
+    "universe": "EARTH-616",
+    "work": "Thunderbolts*",
+    "title": "ニュー・アベンジャーズ誕生",
+    "description": "寄せ集めのアウトサイダーたちがボブ（ヴォイド）の暴走を止める。チームは“ニュー・アベンジャーズ”として世に紹介される。",
+    "characters": ["Yelena Belova", "Bucky Barnes", "John Walker", "Alexei Shostakov", "Ava Starr", "Bob Reynolds"],
+    "importance": "high"
+  },
+  {
+    "year": "2025",
+    "universe": "EARTH-828",
+    "work": "The Fantastic Four: First Steps",
+    "title": "ギャラクタス襲来とドゥームの影",
+    "description": "別の地球（Earth-828）でファンタスティック・フォーがギャラクタスを退ける。ミッドクレジットで、ドゥームと思われる人物がフランクリンのそばに現れる。",
+    "characters": ["Reed Richards", "Sue Storm", "Johnny Storm", "Ben Grimm", "Doctor Doom"],
+    "importance": "high"
+  },
+  {
+    "year": "2026",
+    "universe": "MULTIVERSE",
+    "work": "Avengers: Doomsday",
+    "title": "DOOMSDAY",
+    "description": "マルチバース・サーガの次章。米国公開日は2026年12月18日。物語の詳細は未公開。",
+    "characters": [],
+    "importance": "target"
+  }
+]

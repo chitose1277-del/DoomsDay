@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="#1A2029"/>
+  <circle cx="200" cy="210" r="110" fill="none" stroke="#C49A52" stroke-opacity=".35"/>
+  <path d="M200 90v240M80 210h240" stroke="#C49A52" stroke-opacity=".35"/>
+  <text x="200" y="420" fill="#929BA7" font-family="monospace" font-size="14" letter-spacing="4" text-anchor="middle">IMAGE // CLASSIFIED</text>
+</svg>

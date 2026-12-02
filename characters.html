@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHARACTER DATABASE | PROJECT: DOOMSDAY</title>
+  <meta name="description" content="Avengers: Doomsdayの登場人物を陣営別に整理した非公式キャラクターデータベース。">
+  <meta name="theme-color" content="#101318">
+  <link rel="icon" href="assets/icons/emblem.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/characters.js" defer></script>
+</head>
+<body data-page="characters">
+  <a class="sr-only" href="#main">本文へスキップ</a>
+
+  <div class="sysbar" aria-hidden="true">
+    <div class="container">
+      <span class="sysbar__left sysbar__warn">CLASSIFIED // LEVEL 7 CLEARANCE REQUIRED</span>
+      <span class="sysbar__right"><span>NODE: TRISKELION-ARCHIVE</span><span data-clock>----.--.-- --:--:--</span></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="S.H.I.E.L.D. DATABASE トップへ">
+        <svg class="brand__mark" aria-hidden="true" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M20 2 36 11v18L20 38 4 29V11Z" stroke="#C49A52" stroke-width="1.5"/>
+  <path d="M20 8 31 14v12l-11 6-11-6V14Z" stroke="#C49A52" stroke-opacity=".45"/>
+  <path d="M13 16h14M13 20h14M13 24h9" stroke="#E8E8E8" stroke-width="1.5"/>
+  <circle cx="27" cy="24" r="2" fill="#A83232"/>
+</svg>
+        <span class="brand__text">
+          <span class="brand__name">S.H.I.E.L.D. <em>DATABASE</em></span>
+          <span class="brand__sub">PROJECT: DOOMSDAY</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="メインナビゲーション">
+        <a class="nav__link" href="index.html">HOME</a>
+        <a class="nav__link" href="characters.html">CHARACTERS</a>
+        <a class="nav__link" href="timeline.html">TIMELINE</a>
+        <a class="nav__link" href="glossary.html">GLOSSARY</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <header class="page-head">
+        <div class="page-head__meta">
+          <span class="eyebrow">DB-01 // PERSONNEL FILES</span>
+          <span class="mono">ACCESS GRANTED</span>
+        </div>
+        <h1 class="page-head__title display">CHARACTER <span class="accent">DATABASE</span></h1>
+        <p class="page-head__lead">陣営別の人物ファイル。カードを選択すると詳細ファイルを開きます。陣営はサイト内の分類で、劇中の所属と一致しない場合があります。</p>
+      </header>
+
+      <div class="legend" aria-label="参戦ステータスの凡例">
+        <span><span class="badge badge--confirmed">CONFIRMED</span>公式発表・公式映像で出演が確定</span>
+        <span><span class="badge badge--reported">REPORTED</span>報道ベース（公式未発表）</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="search" role="search">
+          <label class="search__label" for="char-search">QUERY</label>
+          <input id="char-search" type="search" placeholder="名前・別名・能力・説明で検索（例：バッキー / sentry / 盾）" autocomplete="off" spellcheck="false">
+          <span class="search__count" id="result-count" aria-live="polite">-- FILES</span>
+        </div>
+        <div class="toolbar__filters" id="faction-filters" role="group" aria-label="陣営フィルター"></div>
+      </div>
+
+      <div id="results">
+        <div class="state"><span class="mono loading">DECRYPTING PERSONNEL FILES</span></div>
+      </div>
+    </div>
+
+    <div class="modal" id="char-modal" aria-hidden="true">
+      <div class="modal__backdrop" data-close></div>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal__bar">
+          <span class="mono" id="modal-file">FILE NO. ----</span>
+          <button class="modal__close" type="button" data-close>CLOSE <span aria-hidden="true">✕</span></button>
+        </div>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>本サイトは個人による非公式ファンメイドの予習資料です。Marvel Studios、The Walt Disney Company、その他の権利者とは一切関係ありません。作品名・キャラクター名は各権利者に帰属します。</p>
+      <p class="mono">FAN-MADE // UNOFFICIAL</p>
+    </div>
+  </footer>
+</body>
+</html>

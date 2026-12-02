@@ -1,0 +1,132 @@
+/* ==========================================================
+   PROJECT: DOOMSDAY — responsive
+   PC      : > 1024px  (4 columns)
+   Tablet  : 641–1024px (2–3 columns)
+   Phone   : <= 640px  (2 columns / 1 column under 400px)
+   ========================================================== */
+
+@media (max-width: 1100px) {
+  .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hero .container { grid-template-columns: 1fr; gap: 40px; }
+  .threat { max-width: 520px; }
+}
+
+@media (max-width: 1024px) {
+  .briefing { grid-template-columns: 1fr; gap: 24px; }
+  .entries { grid-template-columns: 1fr 1fr; }
+  .entries .entry:last-child { grid-column: 1 / -1; min-height: 0; }
+  .dossier { grid-template-columns: 240px 1fr; }
+}
+
+@media (max-width: 860px) {
+  .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  /* --- Navigation collapses --- */
+  .nav-toggle { display: block; }
+  .nav {
+    position: absolute;
+    top: var(--header-h);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 0 16px;
+    background: rgba(12, 15, 19, 0.98);
+    border-bottom: 1px solid var(--border);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.2s var(--ease), transform 0.2s var(--ease), visibility 0s linear 0.2s;
+  }
+  .nav.is-open {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.2s var(--ease), transform 0.2s var(--ease);
+  }
+  .nav__link { padding: 14px 32px; font-size: 13px; border-bottom: 1px solid var(--border-soft); }
+  .nav__link:last-child { border-bottom: 0; }
+  .nav__link::before, .nav__link::after { opacity: 0.25; }
+
+  .dossier { grid-template-columns: 1fr; }
+  .dossier__side { border-right: 0; border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 180px 1fr; gap: 20px; align-items: start; }
+  .dossier__facts { margin-top: 0; }
+
+  .glossary { grid-template-columns: 1fr; }
+
+  .timeline::before { left: 76px; }
+  .tl-year { grid-template-columns: 76px 1fr; }
+  .tl-year__num { font-size: 28px; }
+  .tl-year__label { padding-right: 14px; }
+  .tl-events { padding-left: 22px; }
+  .tl-event::before { left: -27px; }
+  .tl-event::after { left: -18px; width: 17px; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 14px; background-size: 32px 32px; }
+  .container { padding: 0 18px; }
+  .sysbar__right span:not(:last-child) { display: none; }
+  .sysbar__left { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sysbar__right { flex: none; white-space: nowrap; }
+
+  .brand__sub { display: none; }
+  .brand__name { font-size: 18px; }
+
+  .hero { padding: 56px 0 56px; }
+  .hero__actions .btn { flex: 1; justify-content: center; }
+  .threat { padding: 20px; }
+  .threat__num { font-size: 28px; }
+
+  .page-head { padding: 40px 0 26px; margin-bottom: 20px; }
+
+  .stats { grid-template-columns: 1fr 1fr 1fr; }
+  .stat { padding: 14px 12px; }
+  .stat__num { font-size: 34px; }
+
+  .entries { grid-template-columns: 1fr; }
+  .entry { min-height: 0; }
+  .entry__title { font-size: 28px; }
+
+  .notice { grid-template-columns: 1fr; gap: 8px; }
+
+  .card-grid { gap: 12px; }
+  .card__body { padding: 12px 12px 14px; }
+  .card__name { font-size: 18px; }
+  .card__desc { font-size: 12px; }
+  .card__last { font-size: 11px; }
+  .card__status { right: 6px; bottom: 6px; }
+  .card__status.badge { font-size: 9px; padding: 1px 6px; }
+
+  .faction-group__name { font-size: 22px; }
+  .faction-group__head { gap: 10px; }
+
+  .search__label { display: none; }
+  .search input { padding: 12px 14px; font-size: 16px; /* prevent iOS zoom */ }
+
+  /* Modal fits screen width */
+  .modal { padding: 0; align-items: flex-end; }
+  .modal__panel { max-height: 92vh; max-height: 92dvh; border-left: 0; border-right: 0; border-bottom: 0; }
+  .dossier__side { grid-template-columns: 120px 1fr; padding: 18px; gap: 14px; }
+  .dossier__facts > div { grid-template-columns: 1fr; gap: 0; padding: 6px 0; }
+  .dossier__main { padding: 20px 18px 28px; }
+
+  .term { padding: 16px; }
+}
+
+@media (max-width: 359px) {
+  .card-grid { grid-template-columns: 1fr; }
+  .card { flex-direction: row; }
+  .card__media { width: 38%; flex: none; aspect-ratio: auto; min-height: 180px; border-bottom: 0; border-right: 1px solid var(--border); }
+  .card__desc { display: none; }
+  .dossier__side { grid-template-columns: 1fr; }
+  .dossier__media { max-width: 200px; }
+  .threat__countdown { gap: 4px; }
+  .hero__title { font-size: 46px; }
+}
+
+@media (max-width: 400px) {
+  .threat__countdown { gap: 4px; }
+  .card__alias { font-size: 10px; letter-spacing: 0.08em; }
+  .card__faction { display: none; }
+}

@@ -1,1 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROJECT: DOOMSDAY | S.H.I.E.L.D. DATABASE</title>
+  <meta name="description" content="映画『Avengers: Doomsday』の非公式予習データベース。登場人物・陣営・年表・用語を短時間で把握。">
+  <meta name="theme-color" content="#101318">
+  <link rel="icon" href="assets/icons/emblem.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="sr-only" href="#main">本文へスキップ</a>
 
+  <div class="sysbar" aria-hidden="true">
+    <div class="container">
+      <span class="sysbar__left sysbar__warn">CLASSIFIED // LEVEL 7 CLEARANCE REQUIRED</span>
+      <span class="sysbar__right"><span>NODE: TRISKELION-ARCHIVE</span><span data-clock>----.--.-- --:--:--</span></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="S.H.I.E.L.D. DATABASE トップへ">
+        <svg class="brand__mark" aria-hidden="true" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M20 2 36 11v18L20 38 4 29V11Z" stroke="#C49A52" stroke-width="1.5"/>
+  <path d="M20 8 31 14v12l-11 6-11-6V14Z" stroke="#C49A52" stroke-opacity=".45"/>
+  <path d="M13 16h14M13 20h14M13 24h9" stroke="#E8E8E8" stroke-width="1.5"/>
+  <circle cx="27" cy="24" r="2" fill="#A83232"/>
+</svg>
+        <span class="brand__text">
+          <span class="brand__name">S.H.I.E.L.D. <em>DATABASE</em></span>
+          <span class="brand__sub">PROJECT: DOOMSDAY</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="メインナビゲーション">
+        <a class="nav__link" href="index.html">HOME</a>
+        <a class="nav__link" href="characters.html">CHARACTERS</a>
+        <a class="nav__link" href="timeline.html">TIMELINE</a>
+        <a class="nav__link" href="glossary.html">GLOSSARY</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div>
+          <div class="hero__file">
+            <span class="eyebrow">CASE FILE 0001</span>
+            <span class="mono">CLASSIFICATION: OMEGA</span>
+          </div>
+          <h1 class="hero__title display">
+            <span class="line">PROJECT<span class="colon">:</span></span>
+            <span class="line line--gold">DOOMSDAY</span>
+          </h1>
+          <div class="hero__subtitle">
+            <span class="display">MULTIVERSE THREAT ANALYSIS</span>
+            <span class="mono">FAN-MADE PREPARATION DATABASE</span>
+          </div>
+          <div class="hero__actions">
+            <a class="btn" href="characters.html">ACCESS PERSONNEL FILES <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <aside class="threat frame" aria-label="脅威レベルと公開までのカウントダウン">
+          <div class="threat__head">
+            <span class="mono">THREAT ASSESSMENT</span>
+            <span class="badge badge--threat">LEVEL 07</span>
+          </div>
+          <span class="mono">THREAT LEVEL</span>
+          <div class="threat__level" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="mono" data-countdown-status>T-MINUS // US THEATRICAL RELEASE</span>
+          <div class="threat__countdown" data-countdown="2026-12-18T00:00:00-05:00" role="timer" aria-label="米国公開日までの残り時間">
+            <div class="threat__unit"><span class="threat__num" data-unit="d">--</span><span class="mono">DAYS</span></div>
+            <div class="threat__unit"><span class="threat__num" data-unit="h">--</span><span class="mono">HRS</span></div>
+            <div class="threat__unit"><span class="threat__num" data-unit="m">--</span><span class="mono">MIN</span></div>
+            <div class="threat__unit"><span class="threat__num" data-unit="s">--</span><span class="mono">SEC</span></div>
+          </div>
+          <dl class="threat__rows">
+            <div class="threat__row"><dt>SUBJECT</dt><dd>VICTOR VON DOOM</dd></div>
+            <div class="threat__row"><dt>US RELEASE</dt><dd>2026.12.18</dd></div>
+            <div class="threat__row"><dt>CAST CONFIRMED</dt><dd data-stat="confirmed">--</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="section" aria-labelledby="sec-brief">
+        <div class="section__head">
+          <h2 class="section__title display" id="sec-brief">BRIEFING</h2>
+          <span class="section__no">SEC. 01</span>
+        </div>
+        <div class="briefing">
+          <div class="stats" data-stats>
+            <div class="stat"><span class="stat__num" data-stat="characters">--</span><span class="mono">PERSONNEL</span></div>
+            <div class="stat"><span class="stat__num" data-stat="events">--</span><span class="mono">EVENTS</span></div>
+            <div class="stat"><span class="stat__num" data-stat="terms">--</span><span class="mono">TERMS</span></div>
+          </div>
+          <div class="briefing__body">
+            <p>このデータベースは、映画『<strong>Avengers: Doomsday</strong>』を観る前に、登場人物・陣営・過去の出来事・用語を短時間で把握するための予習資料です。</p>
+            <p>アベンジャーズ本流、ニュー・アベンジャーズ、ワカンダ、タロカン、旧FOX版X-MEN、そして別の地球から来たファンタスティック・フォー。複数の世界にまたがる人物を、陣営ごとの<strong>機密ファイル</strong>として整理しています。</p>
+            <p>出演情報は「参戦確定」と「報道ベース」を分けて表示しています。未公開の役柄やストーリーは推測で補っていません。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="sec-access">
+        <div class="section__head">
+          <h2 class="section__title display" id="sec-access">ACCESS POINTS</h2>
+          <span class="section__no">SEC. 02</span>
+        </div>
+        <div class="entries">
+          <a class="entry frame" href="characters.html">
+            <span class="entry__no">DB-01</span>
+            <h3 class="entry__title display">CHARACTER DATABASE</h3>
+            <p class="entry__desc">陣営別の人物ファイル。能力、重要な過去、最後に確認できる状態、登場作品を一覧で確認。検索・フィルター対応。</p>
+            <div class="entry__foot"><span>PERSONNEL FILES</span><span>OPEN →</span></div>
+          </a>
+          <a class="entry frame" href="timeline.html">
+            <span class="entry__no">DB-02</span>
+            <h3 class="entry__title display">TIMELINE</h3>
+            <p class="entry__desc">ニューヨーク決戦からギャラクタス襲来まで。Doomsdayにつながる重要な出来事を公開年順に整理。</p>
+            <div class="entry__foot"><span>EVENT LOG</span><span>OPEN →</span></div>
+          </a>
+          <a class="entry frame" href="glossary.html">
+            <span class="entry__no">DB-03</span>
+            <h3 class="entry__title display">GLOSSARY</h3>
+            <p class="entry__desc">インフィニティ・ストーン、TVA、マルチバース、ラトベリア。MCUの基本用語を簡潔に解説。</p>
+            <div class="entry__foot"><span>TERMINOLOGY</span><span>OPEN →</span></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="sec-notice">
+        <h2 class="sr-only" id="sec-notice">注記</h2>
+        <div class="notice">
+          <span class="notice__label">NOTICE</span>
+          <div>
+            <p>本サイトは非公式のファンメイドサイトです。Marvel Studios・The Walt Disney Companyとは関係ありません。</p>
+            <p>“S.H.I.E.L.D.のデータベース”は演出上の設定です。掲載情報は公開済みの作品と公式発表・報道をもとにしており、Doomsday本編の内容は含みません。</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>本サイトは個人による非公式ファンメイドの予習資料です。Marvel Studios、The Walt Disney Company、その他の権利者とは一切関係ありません。作品名・キャラクター名は各権利者に帰属します。</p>
+      <p class="mono">FAN-MADE // UNOFFICIAL</p>
+    </div>
+  </footer>
+</body>
+</html>
